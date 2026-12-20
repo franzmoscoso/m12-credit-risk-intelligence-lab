@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si utilizas este proyecto académico, cita el repositorio y la fuente original del dataset."
+title: "Credit Risk Intelligence Lab"
+type: software
+authors:
+  - family-names: Ala
+    given-names: Peggy
+  - family-names: Moscoso
+    given-names: Franz
+version: 1.0.0
+date-released: 2026-12-19
+repository-code: "https://github.com/franzmoscoso/m12-credit-risk-intelligence-lab"
+abstract: "Laboratorio académico de clasificación supervisada de morosidad a 12 meses, comparación de modelos, evaluación independiente y explicabilidad."
+keywords:
+  - credit risk
+  - machine learning
+  - imbalanced classification
+  - catboost
+  - explainable AI

@@ -1,0 +1,4 @@
+,dtype,missing,missing_pct,unique
+ID,int64,0,0.0,45985
+MONTHS_BALANCE,int64,0,0.0,61
+STATUS,string,0,0.0,8

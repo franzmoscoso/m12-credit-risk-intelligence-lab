@@ -1,0 +1,21 @@
+{
+  "selected_model": "catboost",
+  "customers": 4074,
+  "positives": 78,
+  "prevalence": 0.01914580265095729,
+  "average_precision_raw": 0.07415442261358512,
+  "average_precision": 0.07415442261358512,
+  "roc_auc": 0.5840969174302507,
+  "brier_raw": 0.018403960710508843,
+  "brier_calibrated": 0.018461498635950604,
+  "brier_dummy": 0.018779247586266198,
+  "threshold": 0.07542435848971034,
+  "accuracy": 0.979381443298969,
+  "precision": 0.2857142857142857,
+  "recall": 0.05128205128205128,
+  "f2": 0.06134969325153374,
+  "TN": 3986,
+  "FP": 10,
+  "FN": 74,
+  "TP": 4
+}

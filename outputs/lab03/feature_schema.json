@@ -1,0 +1,43 @@
+{
+  "numeric": [
+    "CNT_CHILDREN",
+    "AMT_INCOME_TOTAL",
+    "CNT_FAM_MEMBERS",
+    "EMPLOYMENT_YEARS",
+    "EMPLOYMENT_SPECIAL",
+    "INCOME_PER_MEMBER",
+    "FLAG_WORK_PHONE",
+    "FLAG_PHONE",
+    "FLAG_EMAIL"
+  ],
+  "categorical": [
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY",
+    "NAME_INCOME_TYPE",
+    "NAME_EDUCATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "OCCUPATION_TYPE"
+  ],
+  "features": [
+    "CNT_CHILDREN",
+    "AMT_INCOME_TOTAL",
+    "CNT_FAM_MEMBERS",
+    "EMPLOYMENT_YEARS",
+    "EMPLOYMENT_SPECIAL",
+    "INCOME_PER_MEMBER",
+    "FLAG_WORK_PHONE",
+    "FLAG_PHONE",
+    "FLAG_EMAIL",
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY",
+    "NAME_INCOME_TYPE",
+    "NAME_EDUCATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "OCCUPATION_TYPE"
+  ],
+  "primary_target": "target_60",
+  "secondary_target": "target_30",
+  "random_state": 42
+}
